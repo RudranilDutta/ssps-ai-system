@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ssps-ai-system/static/css/main.e6c13ad2.css",
+    "main.js": "/ssps-ai-system/static/js/main.6fc897c4.js",
+    "static/js/453.03346f77.chunk.js": "/ssps-ai-system/static/js/453.03346f77.chunk.js",
+    "index.html": "/ssps-ai-system/index.html",
+    "main.e6c13ad2.css.map": "/ssps-ai-system/static/css/main.e6c13ad2.css.map",
+    "main.6fc897c4.js.map": "/ssps-ai-system/static/js/main.6fc897c4.js.map",
+    "453.03346f77.chunk.js.map": "/ssps-ai-system/static/js/453.03346f77.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.6fc897c4.js"
+  ]
+}
